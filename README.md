@@ -3,8 +3,8 @@
 Portfolio website for an architect and space designer, built on commission and live at [andreamanzur.com](https://andreamanzur.com).
 
 <p>
-  <img src="docs/proyecto-escritorio.webp" alt="Project page on desktop" width="62%">
-  <img src="docs/proyecto-telefono.webp" alt="Project page on a phone" width="20%">
+  <img src="docs/proyecto-escritorio.webp" alt="Project page on desktop" height="300">
+  <img src="docs/proyecto-telefono.webp" alt="Project page on a phone" height="300">
 </p>
 
 ## What I did
