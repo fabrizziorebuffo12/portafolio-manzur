@@ -328,6 +328,19 @@ img { max-width: 100%; }
     .tarjeta.no-activa { opacity: 0 !important; pointer-events: none; }
     .tarjeta { width: min(1268px, 90vw, calc(36.2vh * var(--ratio))); }
 
+    /* Pagina de proyecto: el bloque (render + controles) se ajusta al alto del
+       render y se centra en la pantalla, sin hueco entre el render y los controles */
+    body.video-page { min-height: 100vh; min-height: 100dvh; display: flex; align-items: center; }
+    .carrusel-3d-contenedor { height: auto; padding: 40px 0 92px; }
+    .tarjetas-track {
+        height: min(calc(90vw / var(--ratio)), 36.2vh);
+        transition: height 0.4s ease;
+    }
+    .tarjeta { top: 50%; }
+    @media (prefers-reduced-motion: reduce) {
+        .tarjetas-track { transition: none; }
+    }
+
     /* Flechas mas cerca del borde */
     .flecha-nav-izq { left: 14px; }
     .flecha-nav-der { right: 14px; }
