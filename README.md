@@ -2,7 +2,10 @@
 
 Portfolio website for an architect and space designer, built on commission and live at [andreamanzur.com](https://andreamanzur.com).
 
-[CAPTURA]
+<p>
+  <img src="docs/proyecto-escritorio.webp" alt="Project page on desktop" width="62%">
+  <img src="docs/proyecto-telefono.webp" alt="Project page on a phone" width="20%">
+</p>
 
 ## What I did
 
